@@ -6,11 +6,13 @@ function actualizarMenuUsuario() {
     if (!userMenu) return;
 
     if (usuario) {
-        userMenu.innerHTML = `
-            <span>Hola, ${escaparHTML(usuario.nombre)}</span>
-            <a href="#" id="cerrar-sesion">Cerrar sesión</a>
-        `;
-    } else {
+    userMenu.innerHTML = `
+        <span>Hola, ${escaparHTML(usuario.nombre)}</span>
+        <a href="#" id="cerrar-sesion">Cerrar sesión</a>
+    `;
+} 
+
+else {
         userMenu.innerHTML = `
             <a href="pages/login.html" class="btn-login">
                 Iniciar sesión
