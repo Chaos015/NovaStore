@@ -17,11 +17,11 @@ Emile Peralta
 Administrador:
 admin@novastore.com
 
-Contrasena:
+Password:
 Admin123*
 
 Usario de Prueba:
 prueba@novastore.com
 
-Contrasena:
+Password:
 Prueba123*

@@ -47,7 +47,7 @@ const cargarDatos = async () => {
                 precio: 650,
                 categoria: 'laptops',
                 stock: 10,
-                imagen: 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80'
+                imagen: 'https://i5.walmartimages.com/seo/Lenovo-IdeaPad-Slim-3-15-Laptop-AMD-Ryzen-3-8GB-RAM-256GB-SSD-Artic-Grey-3-Months-of-Microsoft-365-Personal-included_7953cac8-b606-40c8-9db1-722d9ab37b50.5b36b97cda83d6830df2c5c904c9b467.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF'
             },
             {
                 nombre: 'Laptop HP Pavilion',

@@ -1,5 +1,4 @@
-// NOVASTORE - PANEL DE ADMINISTRACIÓN
-// ==========================================
+// Panel de Administración
 
 // Elementos HTML
 const formularioProducto = document.getElementById('producto-form');
@@ -13,7 +12,7 @@ const tablaPedidos = document.getElementById('pedidos-tabla');
 let productos = [];
 let pedidos = [];
 
-// VERIFICAR ACCESO DE ADMINISTRADOR
+// Verificar acceso de administrador
 
 function verificarAccesoAdmin() {
 
@@ -51,7 +50,7 @@ function verificarAccesoAdmin() {
 
 
 
-// CARGAR PRODUCTOS
+// Cargar Productos
 
 async function cargarProductos() {
 
@@ -118,8 +117,7 @@ function mostrarProductos() {
 
 
 
-//GUARDAR PRODUCTOS
-
+//Guardar Productos
 
 formularioProducto.addEventListener('submit', async (event) => {
 
@@ -177,7 +175,7 @@ formularioProducto.addEventListener('submit', async (event) => {
 });
 
 
-// EDITAR PRODUCTOS
+// Editando Productos
 
 function editarProducto(id) {
 
@@ -204,7 +202,7 @@ function editarProducto(id) {
 
 
 
-// ELIMINAR PRODUCTOS
+// Eliminar Productos
 
 async function eliminarProducto(id) {
 
@@ -293,7 +291,7 @@ async function cargarPedidos() {
 }
 
 
-// MOSTRAR PEDIDOS
+// Mostrar Pedidos
 
 function mostrarPedidos() {
 
@@ -366,7 +364,7 @@ function mostrarPedidos() {
 }
 
 
-// ACTUALIZAR ESTADO DE PEDIDOS
+// Actualizar Estado de Pedidos
 
 tablaPedidos.addEventListener('click', async (event) => {
 
@@ -402,10 +400,7 @@ tablaPedidos.addEventListener('click', async (event) => {
 
 });
 
-
-
-// ACTUALIZAR RESUMEN
-
+// Actualizar Resumen
 
 function actualizarResumen() {
 
@@ -458,7 +453,7 @@ function escaparHTML(texto) {
 
 
 
-// INICIAR PANEL
+// Iniciar Panel
 async function iniciarPanel() {
 
     // Verificar permisos antes de cargar información
