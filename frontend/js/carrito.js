@@ -1,18 +1,3 @@
-// Evitar que los textos introduzcan código HTML no deseado
-function escaparHTML(texto) {
-    return String(texto ?? '').replace(/[&<>"']/g, caracter => {
-        const caracteres = {
-            '&': '&amp;',
-            '<': '&lt;',
-            '>': '&gt;',
-            '"': '&quot;',
-            "'": '&#039;'
-        };
-
-        return caracteres[caracter];
-    });
-}
-
 // Funcion para obtener el carrito guardado en el navegador
 function obtenerCarrito() {
     try {

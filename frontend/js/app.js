@@ -1,3 +1,17 @@
+// Función global para escapar HTML de forma segura
+function escaparHTML(texto) {
+    return String(texto ?? '').replace(/[&<>"']/g, caracter => {
+        const caracteres = {
+            '&': '&amp;',
+            '<': '&lt;',
+            '>': '&gt;',
+            '"': '&quot;',
+            "'": '&#39;'
+        };
+        return caracteres[caracter];
+    });
+}
+
 // Actualizar el menu si el usuario ha iniciado sesión
 function actualizarMenuUsuario() {
     const usuario = obtenerUsuario();
@@ -14,7 +28,7 @@ function actualizarMenuUsuario() {
 
 else {
         userMenu.innerHTML = `
-            <a href="pages/login.html" class="btn-login">
+            <a href="login.html" class="btn-login">
                 Iniciar sesión
             </a>
         `;
@@ -29,6 +43,22 @@ else {
         });
     }
 }
+
+//Navegador exclusivo para administradores
+document.addEventListener('DOMContentLoaded', () => {
+    const usuario = obtenerUsuario();
+    const navbar = document.getElementById('navbar');
+
+    if (usuario && usuario.rol === 'admin' && navbar) {
+        const adminLink = document.createElement('a');
+        adminLink.href = 'admin.html';
+        adminLink.textContent = 'Panel Admin';
+        adminLink.classList.add('btn-admin');
+        navbar.appendChild(adminLink);
+    }
+});
+
+
 
 // Ejecutar al cargar la página
 actualizarMenuUsuario();

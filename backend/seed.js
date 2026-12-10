@@ -14,12 +14,12 @@ const cargarDatos = async () => {
 
         console.log('Conectado a MongoDB');
 
-        // Limpiar los datos anteriores de NovaStore
+        // Limpiar los datos anteriores
         await Usuario.deleteMany({});
         await Producto.deleteMany({});
         await Pedido.deleteMany({});
 
-        // Crear contraseñas encriptadas
+        // Contraseñas encriptadas
         const passwordAdmin = await bcrypt.hash('Admin123*', 10);
         const passwordCliente = await bcrypt.hash('Cliente123*', 10);
 
@@ -47,7 +47,7 @@ const cargarDatos = async () => {
                 precio: 650,
                 categoria: 'laptops',
                 stock: 10,
-                imagen: 'https://placehold.co/600x400?text=Laptop+Lenovo'
+                imagen: 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80'
             },
             {
                 nombre: 'Laptop HP Pavilion',
@@ -55,7 +55,7 @@ const cargarDatos = async () => {
                 precio: 750,
                 categoria: 'laptops',
                 stock: 8,
-                imagen: 'https://placehold.co/600x400?text=Laptop+HP'
+                imagen: 'https://i5.walmartimages.com/seo/HP-Pavilion-13-Laptop-13-3-FHD-Intel-Core-i3-8145U-Intel-UHD-Graphics-620-128GB-SSD-8GB-SDRAM-Fingerprint-reader-13-an0031wm_906cf222-d138-430a-8146-d129b0cca3a2_2.f838f300a6e31f50074faf4091a1da7b.jpeg'
             },
             {
                 nombre: 'Mouse Logitech G203',
@@ -63,7 +63,7 @@ const cargarDatos = async () => {
                 precio: 35,
                 categoria: 'accesorios',
                 stock: 25,
-                imagen: 'https://placehold.co/600x400?text=Mouse+Logitech'
+                imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjF_aTjiFKo7iIk_852NkMTbSYDtdgomvh1XvPZizej5BOtSMP47Lne0Ox&s=10'
             },
             {
                 nombre: 'Teclado mecánico RGB',
@@ -71,7 +71,7 @@ const cargarDatos = async () => {
                 precio: 80,
                 categoria: 'accesorios',
                 stock: 15,
-                imagen: 'https://placehold.co/600x400?text=Teclado+RGB'
+                imagen: 'https://i.ebayimg.com/images/g/T6YAAeSw2CZrAtBO/s-l1200.png'
             },
             {
                 nombre: 'Audífonos inalámbricos',
@@ -79,7 +79,7 @@ const cargarDatos = async () => {
                 precio: 55,
                 categoria: 'audio',
                 stock: 20,
-                imagen: 'https://placehold.co/600x400?text=Audifonos'
+                imagen: 'https://cdn.shopify.com/s/files/1/0829/6543/0527/files/ST-H52783_ONE_AUDIFONO_ON_EAR_NEGRO_PROD_3.jpg?v=1784148025'
             },
             {
                 nombre: 'Monitor Samsung 24 pulgadas',
@@ -87,7 +87,7 @@ const cargarDatos = async () => {
                 precio: 180,
                 categoria: 'monitores',
                 stock: 7,
-                imagen: 'https://placehold.co/600x400?text=Monitor+Samsung'
+                imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTck7kTdxtRhGt4wk68-wzetKQt1YWUbGlu_QZJZ8mnzvsyBAmzJu-2EjAj&s=10'
             }
         ];
 

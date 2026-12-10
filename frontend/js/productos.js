@@ -100,21 +100,6 @@ function mostrarProductos() {
     });
 }
 
-// Evitar interpretar datos de productos como HTML
-function escaparHTML(valor) {
-    return String(valor).replace(/[&<>"']/g, caracter => {
-        const entidades = {
-            '&': '&amp;',
-            '<': '&lt;',
-            '>': '&gt;',
-            '"': '&quot;',
-            "'": '&#39;'
-        };
-
-        return entidades[caracter];
-    });
-}
-
 // Buscar productos mientras escribimos
 document.getElementById('buscador').addEventListener('input', mostrarProductos);
 

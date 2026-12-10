@@ -1,18 +1,3 @@
-// Evitar que los textos introduzcan código HTML no deseado
-function escaparHTML(texto) {
-    return String(texto ?? '').replace(/[&<>"']/g, caracter => {
-        const caracteres = {
-            '&': '&amp;',
-            '<': '&lt;',
-            '>': '&gt;',
-            '"': '&quot;',
-            "'": '&#039;'
-        };
-
-        return caracteres[caracter];
-    });
-}
-
 // Cargar los pedidos del usuario
 async function cargarMisPedidos() {
 
@@ -24,7 +9,6 @@ async function cargarMisPedidos() {
     if (!estaAutenticado()) {
         contenedor.innerHTML = `
             <p>Debes iniciar sesión para consultar tus pedidos.</p>
-            <a href="login.html" class="btn-login">Iniciar sesión</a>
         `;
         return;
     }

@@ -5,17 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Iniciar sesión | NovaStore</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
     <header class="header">
-        <a href="../index.html" class="logo">NovaStore</a>
+        <a href="index.html" class="logo">Nova<span>Store</span></a>
          <nav class="navbar">
+            <nav class="navbar">
             <a href="index.html">Inicio</a>
-            <a href="#productos">Productos</a>
-            <a href="pages/carrito.html">Carrito</a>
-            <a href="pages/mis-pedidos.html">Mis pedidos</a>
+            <a href="index.html#productos">Productos</a>
+            <a href="carrito.html">Carrito</a>
+            <a href="mis-pedidos.html">Mis pedidos</a>
         </nav>
     </header>
 
@@ -33,19 +34,18 @@
                 <input type="password" id="password" required>
             </div>
 
-            <button type="submit">Iniciar sesión</button>
+            <button type="submit" class="btn-primary">Iniciar sesión</button>
 
             <p id="login-mensaje"></p>
         </form>
 
         <p>
-            ¿No tienes cuenta?
-            <a href="registro.html">Regístrate aquí</a>
+            <a href="registro.html" class="register"> ¿No tienes cuenta? Regístrate aquí</a>
         </p>
     </main>
 
-    <script src="../js/api.js"></script>
-    <script src="../js/auth.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
 
     <script>
         const formulario = document.getElementById('login-form');
@@ -62,7 +62,7 @@
 
                 mensaje.textContent = '¡Inicio de sesión exitoso!';
 
-                window.location.href = '../index.html';
+                window.location.href = 'index.html';
 
             } catch (error) {
                 mensaje.textContent = error.message;

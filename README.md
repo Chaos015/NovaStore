@@ -13,3 +13,15 @@ Emile Peralta
 
 4 Panel de administración y documentación
 Emile Peralta
+
+Administrador:
+admin@novastore.com
+
+Contrasena:
+Admin123*
+
+Usario de Prueba:
+prueba@novastore.com
+
+Contrasena:
+Prueba123*
