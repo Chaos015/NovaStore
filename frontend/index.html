@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NovaStore | Projecto Final Tienda En Linea</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Encabezado -->
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            Nova<span>Store</span>
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="pages/carrito.html">Carrito</a>
+        </nav>
+
+        <div class="user-menu" id="user-menu">
+            <a href="pages/login.html" class="btn-login">
+                Iniciar sesión
+            </a>
+        </div>
+
+    </header>
+
+    <!-- Banner principal -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="hero-subtitle">
+                BIENVENIDO A NOVASTORE
+            </p>
+
+            <h1>
+                La tecnología que necesitas,
+                <span>al alcance de tu mano.</span>
+            </h1>
+
+            <p>
+                Descubre laptops, accesorios y dispositivos
+                diseñados para acompañarte todos los días.
+            </p>
+
+            <a href="#productos" class="btn-primary">
+                Explorar productos
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Categorías -->
+    <section class="categories">
+
+        <h2>Explora nuestras categorías</h2>
+
+        <div class="category-list">
+
+            <button class="category-btn" data-category="">
+                Todos
+            </button>
+
+            <button class="category-btn" data-category="laptops">
+                Laptops
+            </button>
+
+            <button class="category-btn" data-category="accesorios">
+                Accesorios
+            </button>
+
+            <button class="category-btn" data-category="audio">
+                Audio
+            </button>
+
+            <button class="category-btn" data-category="monitores">
+                Monitores
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Productos -->
+    <main class="products-section" id="productos">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="section-subtitle">NUESTRO CATÁLOGO</p>
+                <h2>Productos destacados</h2>
+            </div>
+
+            <input
+                type="search"
+                id="buscador"
+                placeholder="Buscar productos..."
+            >
+
+        </div>
+
+        <div id="products-container" class="products-grid">
+
+            <p>Cargando productos...</p>
+
+        </div>
+
+    </main>
+
+    <!-- Footer de página -->
+    <footer class="footer">
+
+        <a href="index.html" class="logo">
+            Nova<span>Store</span>
+        </a>
+
+        <p>
+            Tecnología, calidad y confianza en un solo lugar.
+        </p>
+
+        <p class="copyright">
+            © 2026 NovaStore. Todos los derechos reservados.
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/productos.js"></script>
+    <script src="js/carrito.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
