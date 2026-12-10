@@ -1,3 +1,17 @@
+// Función global para escapar HTML de forma segura
+function escaparHTML(texto) {
+    return String(texto ?? '').replace(/[&<>"']/g, caracter => {
+        const caracteres = {
+            '&': '&amp;',
+            '<': '&lt;',
+            '>': '&gt;',
+            '"': '&quot;',
+            "'": '&#39;'
+        };
+        return caracteres[caracter];
+    });
+}
+
 // Funcion para obtener el carrito guardado en el navegador
 function obtenerCarrito() {
     try {
